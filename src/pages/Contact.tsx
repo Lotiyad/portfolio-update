@@ -1,10 +1,10 @@
 import { useForm, ValidationError } from '@formspree/react';
-import { Github, Linkedin } from 'lucide-react';
+
 import { motion } from 'framer-motion';
 
 export default function Contact() {
   // Replace 'YOUR_FORM_ID' with your actual Formspree form ID
-  const [state, handleSubmit] = useForm('YOUR_FORM_ID');
+  const [state, handleSubmit] = useForm('xjkaayqe');
 
   return (
     <motion.div 
@@ -28,25 +28,9 @@ export default function Contact() {
             I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
           </p>
 
-          <div className="mb-12">
-            <h3 className="text-sm font-bold tracking-widest text-text-secondary uppercase mb-6">
-              Follow Me
-            </h3>
-            <div className="flex items-center space-x-6">
-              <a href="#" className="flex items-center space-x-3 text-white hover:text-brand-blue transition-colors">
-                <Github className="w-6 h-6" />
-                <span className="font-medium">GitHub</span>
-              </a>
-              <a href="#" className="flex items-center space-x-3 text-white hover:text-brand-blue transition-colors">
-                <Linkedin className="w-6 h-6" />
-                <span className="font-medium">LinkedIn</span>
-              </a>
-            </div>
-          </div>
+          
 
-          <div className="pt-12 border-t border-white/10 text-sm text-text-secondary">
-            Based in Seattle, WA. Available for remote work worldwide.
-          </div>
+          
         </motion.div>
 
         {/* Right Column: Form */}

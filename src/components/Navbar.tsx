@@ -11,8 +11,8 @@ export default function Navbar() {
   return (
     <nav className="flex justify-between items-center py-6 px-8 md:px-16 border-b border-white/5 bg-bg-dark">
       <div className="text-xl font-bold tracking-tight">
-        <span className="text-white">DEV.</span>
-        <span className="text-brand-blue">PORTFOLIO</span>
+        
+        <span className="text-brand-blue">LOTI</span>
       </div>
       <div className="flex space-x-8">
         {navLinks.map((link) => (

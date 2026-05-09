@@ -1,15 +1,15 @@
 import { Code2, Server } from 'lucide-react';
 import { motion } from 'framer-motion';
-
+import myImage from '../assets/my-image.jpg';
 export default function About() {
   const languages = [
-    'JavaScript (ES6+)', 'TypeScript', 'React / Next.js', 'Node.js',
-    'Python', 'Go', 'PostgreSQL', 'GraphQL', 'Tailwind CSS'
+  'JavaScript', 'Spring Boot', 'React.js', 'Node.js',
+  'Express.js', 'Flutter', 'PostgreSQL', 'MongoDB', 'Tailwind CSS'
   ];
 
   const tools = [
-    'AWS / GCP', 'Docker', 'Kubernetes', 'Terraform',
-    'Git / GitHub Actions', 'Redis', 'Jest / Cypress', 'Figma'
+     'Docker', 'Kubernetes',
+    'Git / GitHub Actions', 'Figma'
   ];
 
   const containerVariants = {
@@ -42,9 +42,9 @@ export default function About() {
         >
           <div className="absolute inset-0 bg-brand-blue/20"></div>
           <img
-            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop"
+            src={myImage}
             alt="Profile"
-            className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
+            className="w-full h-full object-cover object-[center_15%] grayscale hover:grayscale-0 transition-all duration-500"
           />
         </motion.div>
 
@@ -59,10 +59,11 @@ export default function About() {
           
           <div className="space-y-6 text-text-secondary text-lg leading-relaxed">
             <p>
-              As a seasoned Senior Software Engineer, I have spent over six years architecting high-performance digital solutions, most recently at TechStream Solutions where I led the deployment of microservices serving over a million active users.
+              I am a backend-focused software developer with a strong interest in building scalable and reliable systems. I specialize in designing RESTful APIs, working with databases, and developing robust server-side applications that power modern software solutions.
             </p>
             <p>
-              My professional journey spans from developing specialized web applications at Nexus Digital Agency to optimizing complex backend systems, resulting in significant improvements in API latency and deployment efficiency. Throughout my career, I have combined a deep technical proficiency in React, Node.js, and cloud infrastructure with a passion for mentoring junior talent and collaborating across disciplines to deliver pixel-perfect, scalable experiences that solve real-world problems.
+             Alongside backend development, I am also comfortable working on frontend interfaces and mobile applications, allowing me to contribute across the full stack when needed. 
+             I am passionate about learning new technologies and continuously improving my skills to stay at the forefront of software development. I thrive in collaborative environments where I can contribute to impactful projects and work with other talented engineers.
             </p>
           </div>
         </motion.div>
