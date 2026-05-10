@@ -36,7 +36,7 @@ export default function Projects() {
     },
     {
       title: 'Employee Management System',
-      description: 'A comprehensive employee management.',
+      description: 'A comprehensive employee management system designed to streamline HR processes and improve efficiency.',
       tags: ['Java', 'JavaScript', 'PostgreSQL'],
        githubLink: 'https://github.com/Lotiyad/RestAPI'
     },
