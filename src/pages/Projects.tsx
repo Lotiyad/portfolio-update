@@ -7,7 +7,7 @@ export default function Projects() {
       title: 'Job Portal',
       description: 'A web-based job portal that connects job seekers with employers, allowing users to search, apply for jobs, and manage applications while companies can post and manage job listings.',
       tags: ['Express.js', 'React.js', 'MongoDB'],
-       deployedLink: 'https://job-portal-zmy5.vercel.app/',
+       deployedLink: 'https://job-portal-y1cc.vercel.app/',
         githubLink: 'https://github.com/Lotiyad/job-portal'
     },
     {

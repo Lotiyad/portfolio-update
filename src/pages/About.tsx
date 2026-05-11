@@ -3,8 +3,8 @@ import { motion } from 'framer-motion';
 import myImage from '../assets/my-image.jpg';
 export default function About() {
   const languages = [
-  'JavaScript', 'Spring Boot', 'React.js', 'Node.js',
-  'Express.js', 'Flutter', 'PostgreSQL', 'MongoDB', 'Tailwind CSS'
+    'JavaScript', 'Spring Boot', 'React.js', 'Node.js',
+    'Express.js', 'Flutter', 'PostgreSQL', 'MongoDB', 'Tailwind CSS'
   ];
 
   const tools = [
